@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Passion en Images</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Titan+One&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/Page/favicon.ico" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="section header-section">
+    <div class="fonds-etoiles"></div>
+    <div class="accueil-card">
+        <div class="accueil-content">
+            <div class="accueil-text reveal reveal-text">
+                <h1>Ma passion<br><span>en images</span></h1>
+                <p class="accueil-subtitle">
+                    L’univers des animés et mangas japonais
+                </p>
+                <p class="accueil-description">
+                    J’ai grandi entouré d’animés et de mangas, et depuis tout petit, c’est ma plus grande passion. 
+                    Chaque histoire, chaque personnage m’a fait rêver et m’inspirer. Sur ce site, je partage 
+                    mon univers préféré et les œuvres qui m’ont le plus marqué.
+                </p>
+                <a href="#anime-sections" class="accueil-button">Découvrir ↓</a>
+            </div>
+            <div class="accueil-image reveal reveal-image">
+                <img 
+                src="img/Page/Accueil.webp"
+                alt="Illustration animée japonaise"
+                class="zoomable"
+                onclick="openZoom(
+                    'img/Page/Accueil.webp',
+                    'Illustration d’accueil',
+                    'de l’image',
+                    'https://fr.pinterest.com/pin/606860118509866621/'
+                )"
+                >
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="anime-sections"></div>
+
+<section class="section contribute-section" aria-labelledby="contribute-title">
+    <div class="fonds-etoiles"></div>
+
+    <div class="contribute-content reveal">
+        <h2 id="contribute-title">Partagez vos découvertes</h2>
+        <p class="contribute-intro">
+            Proposez un animé que vous aimez. Tous les champs marqués * sont obligatoires.
+        </p>
+
+        <form id="contribute-form" novalidate>
+
+            <!-- TITRE -->
+            <div class="form-group">
+                <label for="anime-title">
+                    Titre de l’animé <span aria-hidden="true">*</span>
+                </label>
+                <input
+                    type="text"
+                    id="anime-title"
+                    name="anime-title"
+                    required
+                    maxlength="60"
+                    aria-describedby="title-help">
+                <small id="title-help" class="field-help">
+                    Maximum 60 caractères.
+                </small>
+                <p class="error-message" aria-live="polite"></p>
+            </div>
+
+            <!-- IMAGE -->
+            <div class="form-group">
+                <label for="anime-url">
+                    URL de l’image <span aria-hidden="true">*</span>
+                </label>
+                <input
+                    type="url"
+                    id="anime-url"
+                    name="anime-url"
+                    required
+                    aria-describedby="url-help"
+                >
+                <small id="url-help" class="field-help">
+                    Format attendu : https://exemple.com/image.jpg
+                </small>
+                <p class="error-message" aria-live="polite"></p>
+            </div>
+
+            <!-- DESCRIPTION -->
+            <div class="form-group">
+                <label for="anime-desc">
+                    Description / recommandation <span aria-hidden="true">*</span>
+                </label>
+                <textarea
+                    id="anime-desc"
+                    name="anime-desc"
+                    required
+                    maxlength="300"
+                    aria-describedby="desc-help"
+                ></textarea>
+                <small id="desc-help" class="field-help">
+                    300 caractères maximum.
+                </small>
+                <p class="error-message" aria-live="polite"></p>
+            </div>
+
+            <!-- SOURCE -->
+            <div class="form-group">
+                <label for="anime-source">
+                    Source de l’image <span aria-hidden="true">*</span>
+                </label>
+                <input
+                    type="url"
+                    id="anime-source"
+                    name="anime-source"
+                    required
+                    aria-describedby="source-help"
+                >
+                <small id="source-help" class="field-help">
+                    Lien vers le site d’origine (Pinterest, Nautiljon, etc.).
+                </small>
+                <p class="error-message" aria-live="polite"></p>
+            </div>
+
+            <!-- ACTIONS -->
+            <div class="button-group">
+                <button type="button" class="accueil-button" onclick="showPreview()">
+                    Prévisualiser
+                </button>
+                <button type="submit" class="accueil-button">
+                    Envoyer
+                </button>
+            </div>
+
+            <!-- MESSAGE GLOBAL -->
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+
+        </form>
+
+        <!-- INFORMATIONS LÉGALES -->
+        <footer class="footer-inline">
+            <p>
+                Les images partagées restent la propriété de leurs auteurs.
+                Utilisation pédagogique uniquement.
+            </p>
+            <p>
+                <span class="footer-link" onclick="openLegal()">Mentions légales</span>
+            </p>
+        </footer>
+    </div>
+</section>
+
+
+<div id="legal-modal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeLegal()">×</button>
+        <h2>Mentions légales</h2>
+
+        <p><strong>Éditeur du site :</strong><br>
+        Ce site est un projet réalisé dans le cadre pédagogique de la SAÉ 1.05 du BUT Métiers du Multimédia et de l’Internet (MMI).<br>
+        Responsable de la publication : <strong>[Fabien Chen]</strong><br>
+        Statut : Étudiant
+        </p>
+
+        <p><strong>Contact :</strong><br>
+        Adresse e-mail : <strong>[fabien.chen2@edu.univ-eiffel.fr]</strong>
+        </p>
+
+        <p><strong>Hébergement :</strong><br>
+        Le site est hébergé par :<br>
+        <strong>o2switch</strong><br>
+        222-224 Boulevard Gustave Flaubert<br>
+        63000 Clermont-Ferrand – France<br>
+        Téléphone : 04 44 44 60 40
+        </p>
+
+        <p><strong>Propriété intellectuelle :</strong><br>
+        L’ensemble des contenus présents sur ce site (textes, images, vidéos, illustrations) est utilisé dans un cadre strictement pédagogique.<br>
+        Les images et vidéos proviennent de sources externes (sites officiels, plateformes de partage) et restent la propriété de leurs auteurs respectifs.
+        </p>
+
+        <p><strong>Droits d’auteur et réutilisation :</strong><br>
+        Toute reproduction, représentation ou diffusion du contenu de ce site en dehors du cadre pédagogique est interdite sans autorisation préalable des ayants droit.
+        </p>
+
+        <p><strong>Responsabilité :</strong><br>
+        L’éditeur du site ne saurait être tenu responsable du contenu des sites externes accessibles via les liens présents sur ce site.
+        </p>
+
+        <p><strong>Données personnelles :</strong><br>
+        Ce site ne collecte aucune donnée personnelle à des fins commerciales.<br>
+        Les informations saisies via le formulaire de partage sont utilisées uniquement à des fins pédagogiques et ne sont ni stockées durablement, ni transmises à des tiers.
+        </p>
+    </div>
+</div>
+
+<div id="trailer-modal" class="modal">
+    <div class="modal-content trailer-content">
+        <button class="modal-close" onclick="closeTrailer()">×</button>
+
+        <h2 id="trailer-title"></h2>
+
+        <div class="trailer-video">
+            <iframe
+                id="trailer-iframe"
+                src=""
+                title="Trailer"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+            ></iframe>
+        </div>
+    </div>
+</div>
+
+<div id="zoom-modal" class="modal">
+    <div class="modal-content zoom-content">
+        <button class="modal-close" onclick="closeZoom()">×</button>
+        <img id="zoom-image" src="" alt="Image zoomée">
+        <p id="zoom-caption"></p>
+        <p id="zoom-source" class="zoom-source"></p>
+    </div>
+</div>
+
+<button id="scrollTopBtn" aria-label="Remonter en haut de la page">
+    ↑
+</button>
+
+
+<script src="script.js"></script>
+</body>
+</html>

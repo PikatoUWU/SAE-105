@@ -1,0 +1,306 @@
+[
+  {
+    "title": "Oshi no Ko",
+    "description": "Envie de découvrir les coulisses du show-business japonais et un vrai drame familial ?\nPlongez dans les secrets fascinants et parfois cruels de la vie d’idole. Aqua et Ruby, jumeaux réincarnés, découvrent les aspects tragiques de la célébrité de leur mère, Ai Hoshino. Entre drame, mystère et rebondissements surprenants, cet anime explore la célébrité, les mensonges et le prix de la vérité.",
+    "backgroundUrl": "img/Oshinoko/OshinokoBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(236,72,153,0.2), rgba(139,92,246,0.75))",
+    "imageSourceText": "Pinterest",
+    "imageSourceUrl": "https://www.manga-news.com/public/images/characters/oshi-no-ko-ai-hoshino-anime.jpg",
+    "trailerUrl": "https://www.youtube.com/embed/BQ28u-8c-hI",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Ai Hoshino",
+        "imageUrl": "img/Oshinoko/AI.webp",
+        "role": "Idole",
+        "desc": "Vous aimez les idoles parfaites… mais avec un secret ? Idole charismatique et adorée, Ai cache derrière son sourire un monde de sacrifices et de secrets douloureux. Sa vie publique brille de mille feux, mais sa vie privée est fragile et touchante.",
+        "imageSourceText": "Ichigoproduction",
+        "imageSourceUrl": "https://ichigoproduction.com/talent/"
+      },
+      {
+        "name": "Aqua",
+        "imageUrl": "img/Oshinoko/Aqua.webp",
+        "role": "Protagoniste",
+        "desc": "Prêt pour un jeune homme déterminé et rusé ? Fils réincarné d’Ai, Aqua est intelligent, stratégique et prêt à tout pour protéger sa sœur et découvrir la vérité. Sa quête de vengeance le rend fascinant.",
+        "imageSourceText": "Ichigoproduction",
+        "imageSourceUrl": "https://ichigoproduction.com/talent/"
+      },
+      {
+        "name": "Ruby",
+        "imageUrl": "img/Oshinoko/Rubi.webp",
+        "role": "Sœur jumelle",
+        "desc": "Une sœur douce mais pleine de rêves. Ruby est passionnée, attachante et cherche sa place dans un monde cruel tout en poursuivant ses rêves d’idole.",
+        "imageSourceText": "Ichigoproduction",
+        "imageSourceUrl": "https://ichigoproduction.com/talent/"
+      },
+      {
+        "name": "Kana Arima",
+        "imageUrl": "img/Oshinoko/Kana.webp",
+        "role": "Actrice",
+        "desc": "Curieux d’une enfant star devenue idole exigeante ? Talentueuse et perfectionniste, Kana jongle entre l’exigence de son métier et sa sensibilité, ce qui la rend captivante.",
+        "imageSourceText": "Ichigoproduction",
+        "imageSourceUrl": "https://ichigoproduction.com/talent/"
+      }
+    ]
+  },
+  {
+    "title": "Bloom",
+    "description": "Un peu de miel voilà une romance douce et émouvante qui vous fera fondre ? Rintarô, lycéen d’un milieu difficile, rencontre Kaoruko, brillante élève d’un lycée prestigieux. Malgré les différences et rivalités entre leurs écoles, un lien sincère et touchant se tisse. Cet anime célèbre l’amitié, la tendresse et les petits moments qui font grandir.",
+    "backgroundUrl": "img/Bloom/KaoruHanaBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(244,114,182,0.2), rgba(251,146,60,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/wMDwbC-cAQg",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Rintarô Tsumugi",
+        "imageUrl": "img/Bloom/Rintaro.webp",
+        "role": "Protagoniste",
+        "desc": "Un lycéen au cœur d’or malgré les apparences. Timide mais courageux, Rintarô protège ceux qu’il aime et montre que la gentillesse peut se cacher là où on s’y attend le moins.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaoru+hana+wa+rin+to+saku/tsumugi+rintar%C3%B4.html"
+      },
+      {
+        "name": "Kaoruko Waguri",
+        "imageUrl": "img/Bloom/waguri.webp",
+        "role": "Protagoniste",
+        "desc": "Une brillante élève au grand cœur. Intelligente et gentille, Kaoruko brille dans ses études tout en restant humble et empathique.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaoru+hana+wa+rin+to+saku/waguri+kaoruko.html"
+      },
+      {
+        "name": "Subaru Hoshina",
+        "imageUrl": "img/Bloom/Subaru.webp",
+        "role": "Meilleure amie",
+        "desc": "Une amie timide mais loyale. Protectrice et discrète, Subaru soutient toujours ses proches avec sensibilité.",
+        "imageSourceText": "Pinterest",
+        "imageSourceUrl": "https://in.pinterest.com/pin/579064464627105434/"
+      },
+      {
+        "name": "Saku Natsusawa",
+        "imageUrl": "img/Bloom/Saku.webp",
+        "role": "Ami",
+        "desc": "Un ami sarcastique mais bienveillant. Son humour caustique cache un cœur immense et une grande loyauté.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaoru+hana+wa+rin+to+saku/natsusawa+saku.html"
+      }
+    ]
+  },
+  {
+    "title": "Jujutsu Kaisen",
+    "description": "Un peu de baston et de malédictions, ça vous tente ? Yuji Itadori avale un doigt maudit et devient l’hôte de Sukuna, le Roi des Fléaux. Dans un monde rempli de combats spectaculaires et de créatures effrayantes, Yuji apprend à maîtriser ses pouvoirs et à protéger ceux qu’il aime. Cet anime est un cocktail parfait d’adrénaline et d’émotion.",
+    "backgroundUrl": "img/Jujutsu kaisen/JJKBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(220,38,38,0.2), rgba(107,29,61,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/pkKu9hLT-t8",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Yuji Itadori",
+        "imageUrl": "img/Jujutsu kaisen/Yuji.webp",
+        "role": "Protagoniste",
+        "desc": "Héros au grand cœur et au courage immense. Jeune lycéen plein d’entrain, Yuji affronte les dangers avec force et gentillesse.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/jujutsu+kaisen/itadori+yuji.html"
+      },
+      {
+        "name": "Megumi Fushiguro",
+        "imageUrl": "img/Jujutsu kaisen/Megumi.webp",
+        "role": "Exorciste",
+        "desc": "Exorciste mystérieux mais loyal. Calme et réfléchi, Megumi cache une profondeur émotionnelle rare.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/jujutsu+kaisen/fushiguro+megumi.html"
+      },
+      {
+        "name": "Nobara Kugisaki",
+        "imageUrl": "img/Jujutsu kaisen/Nobara.webp",
+        "role": "Exorciste",
+        "desc": "Combattante audacieuse et stylée. Féroce, confiante et drôle, Nobara ne laisse personne indifférent.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/jujutsu+kaisen/kugisaki+nobara.html"    
+      },
+      {
+        "name": "Satoru Gojo",
+        "imageUrl": "img/Jujutsu kaisen/Gojo.webp",
+        "role": "Professeur",
+        "desc": "Professeur charismatique et ultra-puissant. Gojo inspire, fait rire et impressionne à chaque apparition.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/jujutsu+kaisen/gojo+satoru.html"
+      }
+    ]
+  },
+  {
+    "title": "Dr. Stone",
+    "description": "Envie de science, d’inventions folles et de créativité à gogo ? 3700 ans après que l’humanité ait été pétrifiée, Senku se réveille et décide de reconstruire la civilisation grâce à la science. Chaque découverte et invention est racontée avec humour et ingéniosité. Dr. Stone célèbre la curiosité et la persévérance humaine.",
+    "backgroundUrl": "img/Dr Stone/DrstoneBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(15,73,36,0.2), rgba(23,109,62,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/7JwyoE2jZM0",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Senku Ishigami",
+        "imageUrl": "img/Dr Stone/Senku.webp",
+        "role": "Protagoniste",
+        "desc": "Génie scientifique à l’énergie inépuisable. Brillant, curieux et excentrique, Senku utilise la science pour reconstruire le monde.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/dr.+stone/ishigami+senk%C3%BB.html"
+      },
+      {
+        "name": "Taiju Oki",
+        "imageUrl": "img/Dr Stone/Taiju.webp",
+        "role": "Ami",
+        "desc": "Ami loyal au cœur énorme. Fort et enthousiaste, il apporte courage et soutien.",
+        "imageSourceText": "Pinterest",
+        "imageSourceUrl": "https://mx.pinterest.com/pin/1087900853736575300/"
+      },
+      {
+        "name": "Yuzuriha Ogawa",
+        "imageUrl": "img/Dr Stone/Yuzuriha.webp",
+        "role": "Artisane",
+        "desc": "Artisane talentueuse et perspicace. Créative et douce, elle est passionnée et très attachante.",
+        "imageSourceText": "Fandom",
+        "imageSourceUrl": "https://dr-stone.fandom.com/es/wiki/Yuzuriha_Ogawa"
+      },
+      {
+        "name": "Chrome",
+        "imageUrl": "img/Dr Stone/Chrome.webp",
+        "role": "Sorcier",
+        "desc": "Scientifique autodidacte qu’on adore. Curieux et inventif, son énergie communicative le rend indispensable.",
+        "imageSourceText": "Fandom",
+        "imageSourceUrl": "https://dr-stone.fandom.com/fr/wiki/Chrome"
+      }
+    ]
+  },
+  {
+    "title": "Kaiju No. 8",
+    "description": "Prêt pour une bonne dose d’action et de monstres géants ? Kafka Hibino, trentenaire ordinaire, devient un Kaiju et plonge dans un monde rempli de créatures gigantesques et de combats intenses. Entre humour, émotion et affrontements spectaculaires, cet anime explore courage, amitié et résilience.",
+    "backgroundUrl": "img/Kaiju n8/KaijuN8Background.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(23,22,24,0.2), rgba(93,89,97,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/Su1wXtZSPHE",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Kafka Hibino",
+        "imageUrl": "img/Kaiju n8/Kafka.webp",
+        "role": "Protagoniste",
+        "desc": "Héros qui devient un monstre par accident. Optimiste et courageux, Kafka jongle entre sa vie normale et ses nouvelles capacités.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaiju+n%C2%B08/hibino+kafka.html"
+
+      },
+      {
+        "name": "Mina Ashiro",
+        "imageUrl": "img/Kaiju n8/Mina.webp",
+        "role": "Capitaine",
+        "desc": "Capitaine solide et inspirante. Forte et juste, elle protège ses équipes avec humanité.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaiju+n%C2%B08/ashiro+mina.html"
+      },
+      {
+        "name": "Reno Ichikawa",
+        "imageUrl": "img/Kaiju n8/Reno.webp",
+        "role": "Recrue",
+        "desc": "Stratège sérieux mais attachant. Intelligent et loyal, il cache un côté humain touchant.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaiju+n%C2%B08/ichikawa+reno.html"
+      },
+      {
+        "name": "Soshiro Hoshina",
+        "imageUrl": "img/Kaiju n8/Soshiro.webp",
+        "role": "Vice-capitaine",
+        "desc": "Vice-capitaine mystérieux et puissant. Silencieux et redoutable, il impose respect et fascination.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/kaiju+n%C2%B08/hoshina+soshiro.html"
+      }
+    ]
+  },
+  {
+    "title": "Ameku Takao's Detective Karte",
+    "description": "Envie de mystère médical à Dr. House ? Dr. Takao Ameku, médecin autiste et brillant, résout des affaires médicales impossibles grâce à sa logique et son regard unique. L’intrigue captivante et les personnages attachants rendent cet anime palpitant et original.",
+    "backgroundUrl": "img/Takao Detective/AmekuBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(14,165,233,0.2), rgba(6,182,212,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/0Hr5Gu8nG8w",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Takao Ameku",
+        "imageUrl": "img/Takao Detective/Ameku.webp",
+        "role": "Protagoniste",
+        "desc": "Enquêtrice brillante et originale. Médecin géniale, elle résout les mystères médicaux avec logique et intuition.",
+        "imageSourceText": "Allociné",
+        "imageSourceUrl": "https://www.allocine.fr/series/ficheserie-1000000269/saison-1000000591/"
+      },
+      {
+        "name": "Yu Takanashi",
+        "imageUrl": "img/Takao Detective/Yu.webp",
+        "role": "Assistant",
+        "desc": "Assistant fidèle et compétent. Patient et efficace, il soutient Takao dans chaque enquête.",
+        "imageSourceText": "Anisearch",
+        "imageSourceUrl": "https://www.anisearch.fr/character/130163,yuu-takanashi"
+      },
+      {
+        "name": "Mazuru Ameku",
+        "imageUrl": "img/Takao Detective/Mazuru.webp",
+        "role": "Sœur",
+        "desc": "Une sœur qui contrôle tout mais avec cœur. Forte et organisée, elle équilibre le chaos.",
+        "imageSourceText": "Anisearch",
+        "imageSourceUrl": "https://www.anisearch.com/character/130165,mazuru-ameku"
+      },
+      {
+        "name": "Mai Konoike",
+        "imageUrl": "img/Takao Detective/Mai.webp",
+        "role": "Assistante",
+        "desc": "Assistante parfaite et dévouée. Toujours attentive et efficace, elle aide Takao à atteindre ses objectifs.",
+        "imageSourceText": "Anime-planet",
+        "imageSourceUrl": "https://www.anime-planet.com/characters/mai-konoike"
+      }
+    ]
+  },
+  {
+    "title": "Frieren: Beyond Journey's End",
+    "description": "Vous voulez une aventure poétique et réfléchie après la fin d’une grande quête ? Frieren, elfe millénaire, découvre la valeur de l’amitié et des émotions humaines après la victoire contre le Roi Démon. Poétique, émouvant et visuellement sublime, cet anime nous plonge dans une méditation sur la vie et les liens qui nous façonnent.",
+    "backgroundUrl": "img/Frieren/FrierenBackground.webp",
+    "overlayColor": "linear-gradient(135deg, rgba(200,197,209,0.2), rgba(184,206,243,0.75))",
+    "trailerUrl": "https://www.youtube.com/embed/SpCVMuAMzNc",
+    "sourceUrl": "https://www.nautiljon.com/",
+    "sourceText": "Nautiljon",
+    "characters": [
+      {
+        "name": "Frieren",
+        "imageUrl": "img/Frieren/Frieren.webp",
+        "role": "Protagoniste",
+        "desc": "Elfe millénaire à la découverte des émotions humaines. Détachée mais curieuse, elle cherche à comprendre la valeur des relations.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/sousou+no+frieren/frieren.html"
+      },
+      {
+        "name": "Fern",
+        "imageUrl": "img/Frieren/Fern.webp",
+        "role": "Apprentie",
+        "desc": "Apprentie sérieuse et pleine de potentiel. Dévouée et appliquée, elle apprend avec rigueur et sensibilité.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/sousou+no+frieren/fern.html"
+      },
+      {
+        "name": "Stark",
+        "imageUrl": "img/Frieren/Stark.webp",
+        "role": "Guerrier",
+        "desc": "Guerrier timide mais redoutable. Fort et loyal, il combine puissance et prudence.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/sousou+no+frieren/stark.html"
+      },
+      {
+        "name": "Sein",
+        "imageUrl": "img/Frieren/Sein.webp",
+        "role": "Héros défunt",
+        "desc": "Héros disparu qui continue d’inspirer. Son héritage guide Frieren et les autres, ajoutant émotion et profondeur à l’histoire.",
+        "imageSourceText": "Nautiljon",
+        "imageSourceUrl": "https://www.nautiljon.com/persos/sousou+no+frieren/sein.html"
+      }
+    ]
+  }
+]
